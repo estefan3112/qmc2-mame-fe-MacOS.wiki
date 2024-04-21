@@ -30,7 +30,7 @@ When either the setup wizard is finished or the welcome dialog's OK button is pr
 
 To avoid confusion of the stored setup, it's important that only one instance of QMC2 is running at a time (under the same user's account), so it checks this before it actually starts:
 
-Single-instance check warning message
+<img width="437" alt="Bildschirmfoto 2024-04-21 um 19 15 41" src="https://github.com/estefan3112/qmc2-mame-fe-MacOS/assets/24915559/eef654db-af87-4078-b6bf-6050937364ef">
 
 When you see this message, it simply means that QMC2 thinks another instance of its kind is already running because the corresponding flag in the stored setup hasn't been cleared (yet). However, this could just be the result of a previous crash or an external kill, so don't be surprised when this message box pops up instead of the GUI. Just decide what should be done: exit now, accept once or ignore completely. When you're sure that there's no other instance running, select once!
 
