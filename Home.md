@@ -10,7 +10,7 @@ Binary QMC2 packages are meanwhile created for many platforms and distributions.
 
 Building QMC2 from source requires a bit more than that and is described in [this FAQ](https://web.archive.org/web/20230217025025/https://wiki.batcom-it.net/index.php/QMC2_FAQ#Build_and_installation_instructions_for_specific_distributions).
 
-Required MAME version
+### Required MAME version
 
 Since QMC2 0.242 the required minimum version of MAME is 0.242! If you're not using this version (at least), please upgrade MAME before going on.
 
