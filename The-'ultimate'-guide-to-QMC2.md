@@ -47,8 +47,8 @@ Because the ROM path is so essential for making the emulator even work, QMC2 wil
 
 Additionally you'll find corresponding warnings in the [front-end log](https://web.archive.org/web/20230217025025/https://wiki.batcom-it.net/index.php/The_%27ultimate%27_guide_to_QMC2#Front-end_log):
 
-12:54:12.110: WARNING: ROM path '/home/games/mame/roms2' doesn't exist
-12:54:12.114: WARNING: ROM path '/home/games/mame/roms3' doesn't exist
+> 12:54:12.110: WARNING: ROM path '/home/games/mame/roms2' doesn't exist
+> 12:54:12.114: WARNING: ROM path '/home/games/mame/roms3' doesn't exist
 
 Unless you choose to ignore this message it will continue to check the ROM path setting and pop up this warning in case of trouble. The check is done each time after QMC2 has initially loaded the machine list.
 
