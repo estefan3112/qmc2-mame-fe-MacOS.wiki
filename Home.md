@@ -1,6 +1,6 @@
 This is an attempt to revive the QMC2 documentation that currently is only available in the Web Archive:
 
-https://wiki.batcom-it.net/index.php/The_%27ultimate%27_guide_to_QMC2
+https://web.archive.org/web/20230217025025/https://wiki.batcom-it.net/index.php/The_%27ultimate%27_guide_to_QMC2
 
 ### Introduction
 
