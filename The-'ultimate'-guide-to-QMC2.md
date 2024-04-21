@@ -26,6 +26,32 @@ Later on the classic welcome screen will be displayed when you pass the -r (reco
 
 When either the setup wizard is finished or the welcome dialog's OK button is pressed, QMC2's main widget will be opened and all required data will be read from the emulator (or from [caches](https://web.archive.org/web/20230217025025/https://wiki.batcom-it.net/index.php/The_%27ultimate%27_guide_to_QMC2#Cache_files_.2F_folders), if available).
 
+## Single-instance check
+
+To avoid confusion of the stored setup, it's important that only one instance of QMC2 is running at a time (under the same user's account), so it checks this before it actually starts:
+
+Single-instance check warning message
+
+When you see this message, it simply means that QMC2 thinks another instance of its kind is already running because the corresponding flag in the stored setup hasn't been cleared (yet). However, this could just be the result of a previous crash or an external kill, so don't be surprised when this message box pops up instead of the GUI. Just decide what should be done: exit now, accept once or ignore completely. When you're sure that there's no other instance running, select once!
+
+If you decide to ignore this and multiple instances of QMC2 are currently running under your account, configuration changes may only be valid for the last standing instance! However, this has no impact on the consistency of the data, which means that it's basically not very harmful. So there's an option in the [front-end configuration](https://web.archive.org/web/20230217025025/https://wiki.batcom-it.net/index.php/The_%27ultimate%27_guide_to_QMC2#GUI) to switch this check on/off at any time. But since some of your recent changes to whatever settings may get lost, we do not recommend to ignore this completely!
+
+Note that by using different [configuration paths](https://web.archive.org/web/20230217025025/https://wiki.batcom-it.net/index.php/The_%27ultimate%27_guide_to_QMC2#Configuration_path) you still CAN use multiple instances of QMC2 safely!
+
+Also, single-instance checking is not performed for [QMC2 Arcade](https://web.archive.org/web/20230217025025/https://wiki.batcom-it.net/index.php/The_%27ultimate%27_guide_to_QMC2#Arcade_mode) which was designed to cleanly run multiple times.
+ROM path verification
+
+Because the ROM path is so essential for making the emulator even work, QMC2 will pop up a warning message if there are any obvious problems with its current setting (i.e. a directory doesn't exist or isn't accessible):
+
+## ROM path warning
+
+Additionally you'll find corresponding warnings in the [front-end log](https://web.archive.org/web/20230217025025/https://wiki.batcom-it.net/index.php/The_%27ultimate%27_guide_to_QMC2#Front-end_log):
+
+12:54:12.110: WARNING: ROM path '/home/games/mame/roms2' doesn't exist
+12:54:12.114: WARNING: ROM path '/home/games/mame/roms3' doesn't exist
+
+Unless you choose to ignore this message it will continue to check the ROM path setting and pop up this warning in case of trouble. The check is done each time after QMC2 has initially loaded the machine list.
+
 
 
 
