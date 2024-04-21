@@ -2,7 +2,7 @@ This is an attempt to revive the QMC2 documentation that currently is only avail
 
 https://web.archive.org/web/20230217025025/https://wiki.batcom-it.net/index.php/The_%27ultimate%27_guide_to_QMC2
 
-## Introduction
+# Introduction
 
 QMC2 is a graphical front-end based on [Qt](https://www.qt.io/) for the great [M.A.M.E.](https://mamedev.org/) emulator. As a front-end it needs access to the emulator binary (executable file) and some of its data in order to be useful in any way.
 
